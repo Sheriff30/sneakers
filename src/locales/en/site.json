@@ -1,0 +1,163 @@
+{
+  "nav": {
+    "collections": "Collections",
+    "men": "Men",
+    "women": "Women",
+    "about": "About",
+    "contact": "Contact",
+    "main": "Main menu",
+    "menu": "Open the menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "language": "العربية",
+    "logo": "Sneakers, home",
+    "demo": "A demo shop: nothing is charged or shipped."
+  },
+  "account": {
+    "open": "Account of {{name}}",
+    "guest": "Account: not signed in",
+    "title": "Your account",
+    "hint": "Sign in to keep your orders in one place",
+    "signUp": "Create an account",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "mine": "My orders",
+    "orders_one": "{{count}} order",
+    "orders_other": "{{count}} orders"
+  },
+  "cart": {
+    "title": "Cart",
+    "open_one": "Cart, {{count}} item",
+    "open_other": "Cart, {{count}} items",
+    "open_zero": "Cart, empty",
+    "empty": "Your cart is empty.",
+    "checkout": "Checkout",
+    "remove": "Remove {{name}}",
+    "added_one": "Added to your cart",
+    "added_other": "{{count}} added to your cart",
+    "full": "Ten of a kind is the most in one order"
+  },
+  "product": {
+    "company": "Sneaker Company",
+    "add": "Add to cart",
+    "more": "One more",
+    "less": "One less",
+    "quantity": "Quantity",
+    "old": "Before",
+    "off": "{{percent}}% off",
+    "next": "Next picture",
+    "previous": "Previous picture",
+    "view": "Picture {{number}}",
+    "zoom": "Open the pictures large",
+    "pictures": "Pictures of {{name}}",
+    "others": "More colors",
+    "none": "We couldn’t find that shoe."
+  },
+  "shoe": {
+    "fall": {
+      "name": "Fall Limited Edition Sneakers",
+      "text": "These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they’ll withstand everything the weather can offer."
+    },
+    "lagoon": {
+      "name": "Lagoon Low-Top Sneakers",
+      "text": "Cool suede over the toe, a flash of blue at the heel. Light enough for a long day out, and just as good the day after."
+    },
+    "forest": {
+      "name": "Forest Trail-Tone Sneakers",
+      "text": "Soft green suede and a white leather side, on a sole stitched all the way round. Made for walks that turn out longer than planned."
+    },
+    "midnight": {
+      "name": "Midnight Court Sneakers",
+      "text": "A quiet blue that goes with everything you own. Padded at the ankle, firm underfoot, ready for the last train home."
+    },
+    "berry": {
+      "name": "Berry Pop Sneakers",
+      "text": "Rose suede with a berry heel, for days that need some color. The laces are cotton, and a second pair comes in the box."
+    },
+    "plum": {
+      "name": "Plum Studio Sneakers",
+      "text": "Lilac suede, clean white leather and a heel in deep plum. Dressed up or down, they do the talking."
+    }
+  },
+  "list": {
+    "collections": {
+      "title": "Collections",
+      "text": "One shape, six moods. Every pair is cut from the same pattern and finished in its own color."
+    },
+    "men": {
+      "title": "Men",
+      "text": "Sizes 40 to 47, in four colors."
+    },
+    "women": {
+      "title": "Women",
+      "text": "Sizes 35 to 42, in four colors."
+    }
+  },
+  "about": {
+    "title": "One shoe, made properly",
+    "text": "We make a single low-top sneaker, and we have been making it better since 2014. No seasons to chase, no logo on the side: leather that softens, a sole that is stitched as well as glued, and a color for every mood.",
+    "facts": {
+      "sole": {
+        "name": "Stitched soles",
+        "text": "A line of thread runs all the way round, so the sole stays on when the glue gives up."
+      },
+      "suede": {
+        "name": "Suede from offcuts",
+        "text": "The toe and the side come from pieces other makers throw away."
+      },
+      "repair": {
+        "name": "Repaired, not replaced",
+        "text": "Send them back after a few years. We put on a new sole and new laces."
+      }
+    },
+    "shop": "See the collection"
+  },
+  "contact": {
+    "title": "Say hello",
+    "text": "Questions about a size, an order or a repair? A person answers, usually the same day.",
+    "mail": "Email",
+    "phone": "Phone",
+    "place": "Workshop",
+    "address": "12 Foundry Lane, Portland"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "text": "This is a demo shop: no card is asked for, and nothing is charged or shipped.",
+    "contact": "About you",
+    "shipping": "Where it goes",
+    "name": "Your name",
+    "namePlaceholder": "Alexei Ward",
+    "email": "Email address",
+    "address": "Address",
+    "addressPlaceholder": "1137 Williams Avenue",
+    "city": "City",
+    "cityPlaceholder": "New York",
+    "zip": "ZIP code",
+    "country": "Country",
+    "countryPlaceholder": "United States",
+    "required": "Can’t be empty",
+    "badEmail": "Not an email address",
+    "tooLong": "Too long",
+    "summary": "Your order",
+    "shippingCost": "Shipping",
+    "free": "Free",
+    "total": "Total",
+    "place": "Place the order",
+    "failed": "We couldn’t place your order. Check your connection and try again.",
+    "busy": "Too many orders from this address. Try again in an hour."
+  },
+  "done": {
+    "title": "Thank you, {{name}}",
+    "text": "Order {{number}} is in, for {{total}}. We start packing today.",
+    "account": "Create an account to keep this order and the next ones in one place.",
+    "mine": "See my orders",
+    "home": "Keep looking"
+  },
+  "orders": {
+    "title": "My orders",
+    "none": "You have no orders yet.",
+    "number": "Order {{number}}",
+    "failed": "We couldn’t load your orders.",
+    "retry": "Try again"
+  }
+}
