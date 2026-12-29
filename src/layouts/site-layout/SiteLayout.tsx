@@ -38,7 +38,12 @@ export default function SiteLayout() {
             </div>
           </Suspense>
         </main>
-        <footer className="column text-slate desktop:pt-28 pt-20 pb-8 text-center text-sm">{t('nav.demo')}</footer>
+        <footer className="column text-slate desktop:pt-28 pt-20 pb-8 text-center text-sm">
+          {t('nav.demo')}
+          <span lang="en" dir="ltr" className="mt-1 block">
+            Made with love by Sherif Fouad
+          </span>
+        </footer>
       </div>
       <ScrollRestoration />
     </>
