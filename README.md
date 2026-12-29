@@ -2,7 +2,7 @@
 
 One low-top shoe in six colors: see it from every side, fill a cart, order. In English and Arabic.
 
-**Live:** https://LIVE
+**Live:** https://sneakers-indol-seven.vercel.app
 
 A demo project: no card is asked for, and nothing is charged or shipped.
 
